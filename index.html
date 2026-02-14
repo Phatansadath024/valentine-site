@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Javeria Wahab</title>
+
+  <!-- ✅ CSS -->
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<audio id="bgMusic" src="assets/music.mp3" preload="auto" loop></audio>
+<body>
+  <div class="container">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="brand">
+        ✨ <span>For</span>
+        <span class="badge">Javeria Wahab</span>
+      </div>
+
+      <nav class="nav">
+        <a href="quiz.html">Quiz</a>
+        <a href="final.html">Final</a>
+        <button class="musicBtn" id="musicBtn" type="button" aria-label="Toggle music">
+            <span class="dotPulse" aria-hidden="true"></span>
+            <span id="musicLabel">Play music</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>
+          A little <span class="accent">memory book</span><br/>
+          made for you.
+        </h1>
+
+        <p>
+        The things I never want you to forget.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#photos">Open memories</a>
+          <a class="btn" href="quiz.html">Quiz</a>
+          <a class="btn" href="final.html">Go to final</a>
+        </div>
+      </div>
+
+      <div class="heroCard">
+        <h3>Today’s vibe</h3>
+        <p class="mini">
+          Cute. Warm. A little chaotic. Exactly like us.
+          <br/>Ready For Quicky!!!!
+        </p>
+
+        
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section class="section" id="photos">
+      <h2>Our photos</h2>
+      <p>
+        Click any photo to view big.
+      </p>
+
+      <div class="grid">
+        <!-- Photo 1 -->
+        <div class="polaroid" style="--tilt:-2deg">
+          <div class="photo"
+               data-full="assets/photos/p1.jpg"
+               data-type="video"
+               data-caption="This smile. I still remember this moment."
+               data-alt="Memory 1">
+            <img src="assets/photos/p1.jpg" alt="Memory 1">
+          </div>
+          <div class="caption">This smile.</div>
+          <div class="subcap">I still remember this moment.</div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="polaroid" style="--tilt:2deg">
+          <div class="photo"
+               data-full="assets/photos/p2.jpg"
+               data-caption="Our vibe — comfort + chaos in the best way."
+               data-alt="Memory 2">
+            <img src="assets/photos/p2.jpg" alt="Memory 2">
+          </div>
+          <div class="caption">Our vibe.</div>
+          <div class="subcap">Comfort + chaos in the best way.</div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="polaroid" style="--tilt:-1deg">
+          <div class="photo"
+               data-full="assets/photos/p3.jpg"
+               data-caption="Favorite day. I’d replay it again and again."
+               data-alt="Memory 3">
+            <img src="assets/photos/p3.jpg" alt="Memory 3">
+          </div>
+          <div class="caption">Favorite day.</div>
+          <div class="subcap">I’d replay it again and again.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section">
+      <h2>Little timeline</h2>
+      <p></p>
+
+      <div class="timeline">
+        <div class="titem">
+          <div class="dot"></div>
+          <div class="tcontent">
+            <h4>First time we met</h4>
+            <p>I first saw you in a café in Sinlos. You were having a drink, looked at me, and casually asked for a cigarette.
+I didn’t know then that such a small moment would turn into something this big.</p>
+          </div>
+        </div>
+
+        <div class="titem">
+          <div class="dot"></div>
+          <div class="tcontent">
+            <h4>Favorite moment</h4>
+            <p>Sharing daily work routine</p>
+          </div>
+        </div>
+
+        <div class="titem">
+          <div class="dot"></div>
+          <div class="tcontent">
+            <h4>One thing I admire about you</h4>
+            <p>You’re soft without being weak, strong without being loud.
+That balance is rare.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">Made by Sadath ji. Saved for Silver Padi.</div>
+  </div>
+
+  <!-- LIGHTBOX (click photo -> view big) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lbCard">
+      <div class="lbTop">
+        <div class="lbTitle">Memories ✨</div>
+        <div class="lbBtns">
+          <button class="lbBtn" id="lbClose">Close</button>
+        </div>
+      </div>
+
+      <div class="lbBody">
+        <img id="lightboxImg" src="" alt="Photo">
+        <video id="lightboxVideo"
+         style="display:none"
+         controls
+         playsinline>
+        </video>
+        <div class="lbArrows">
+          <button class="lbArrow" id="lbPrev" aria-label="Previous">‹</button>
+          <button class="lbArrow" id="lbNext" aria-label="Next">›</button>
+        </div>
+      </div>
+
+      <div class="lbCaption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- ✅ JS (Lightbox is inside this file) -->
+  <script defer src="assets/app.js"></script>
+</body>
+</html>

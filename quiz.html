@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz — For Her</title>
+
+  <!-- ✅ CSS -->
+  <link rel="stylesheet" href="./assets/style.css" />
+  <!-- ✅ JS -->
+  <script defer src="./assets/app.js"></script>
+</head>
+<!-- 🎵 Global background music -->
+<audio id="bgMusic" src="assets/music.mp3" preload="auto" loop></audio>
+
+<body>
+  <div class="container">
+    <div class="nav">
+      <div class="brand">🎯 <span>Mini Quiz</span></div>
+
+      <div class="row" style="margin:0">
+        <a class="pill" href="./index.html">Home</a>
+        <button class="musicBtn" id="musicBtn" type="button">
+            <span class="dotPulse"></span>
+            <span id="musicLabel">Play music</span>
+        </button>
+
+        <a class="pill" href="./final.html">Final</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+
+      <h1>Quick quiz.</h1>
+      <p>No pressure. The correct answers are… emotionally correct 😄</p>
+    </section>
+
+    <div id="quizBox"></div>
+
+    <div class="footer">Replace questions in <span class="kbd">assets/app.js</span>.</div>
+  </div>
+</body>
+</html>

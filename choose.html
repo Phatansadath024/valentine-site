@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Choose — For Her</title>
+
+  <!-- ✅ CSS -->
+  <link rel="stylesheet" href="./assets/style.css" />
+  <!-- ✅ JS -->
+  <script defer src="./assets/app.js"></script>
+</head>
+<!-- 🎵 Global background music -->
+<audio id="bgMusic" src="assets/music.mp3" preload="auto" loop></audio>
+
+<body>
+  <div class="container">
+    <div class="nav">
+      <div class="brand">🧩 <span>Pick a button</span></div>
+
+      <div class="row" style="margin:0">
+        <a class="pill" href="./index.html">Home</a>
+        <a class="pill" href="./notes.html">Notes</a>
+        <a class="pill" href="./final.html">Final</a>
+        <button class="musicBtn" id="musicBtn" type="button">
+        <span class="dotPulse"></span>
+        <span id="musicLabel">Play music</span>
+        </button>
+
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+
+      <h1>You control this page.</h1>
+      <p>Click any button. It will answer back 😄</p>
+
+      <div class="row">
+        <button class="btn" data-kind="laugh">Make me laugh</button>
+        <button class="btn" data-kind="sweet">Something sweet</button>
+        <button class="btn" data-kind="weird">Spicy cute 😉</button>
+        <button class="btn primary" data-kind="secret">A secret</button>
+      </div>
+    </section>
+
+    <div class="card">
+      <h2>Response</h2>
+      <p id="chooseOutput" style="font-size:18px; margin-top:10px">
+        Click a button above 🙂
+      </p>
+    </div>
+
+    <div class="footer">Tip: click the same button multiple times.</div>
+  </div>
+</body>
+</html>

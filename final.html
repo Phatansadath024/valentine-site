@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Final — For Her</title>
+
+  <link rel="stylesheet" href="./assets/style.css" />
+  <script defer src="./assets/app.js"></script>
+</head>
+<!-- 🎵 Global background music -->
+<audio id="bgMusic" src="assets/music.mp3" preload="auto" loop></audio>
+
+<body>
+  <canvas id="confetti"></canvas>
+
+  <div class="container">
+    <div class="nav">
+      <div class="brand">🔓 <span>Final</span></div>
+
+      <div class="row" style="margin:0">
+
+        <a class="pill" href="./index.html">Home</a>
+        <a class="pill" href="./quiz.html">Quiz</a>
+        <button class="musicBtn" id="musicBtn" type="button">
+            <span class="dotPulse"></span>
+            <span id="musicLabel">Play music</span>
+        </button>
+
+      </div>
+    </div>
+
+    <section class="hero">
+      <h1>Unlock the last message.</h1>
+      <p>Hold the button for ~2 seconds 👇</p>
+
+      <div class="row" style="align-items:center">
+        <button class="btn primary" id="holdBtn">Hold to unlock</button>
+
+        <div style="flex:1; min-width:220px; height:12px; border:1px solid var(--stroke); border-radius:999px; overflow:hidden; background:rgba(255,255,255,0.55)">
+          <div id="holdBar" style="height:100%; width:0%; background:rgba(255,63,142,0.30)"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">Made by Phatan. Saved for Chudail.</div>
+  </div>
+
+  <!-- ✅ PREMIUM FINAL MODAL -->
+  <div class="finalStage" id="finalStage">
+    <div class="finalCard">
+      <div class="finalHeader">
+        <span class="kicker">✨ Private • Just for you</span>
+        <h2 id="finalTitle">If you’re reading this… it worked.</h2>
+      </div>
+
+      <div class="finalBody" id="finalBody">
+        <p class="finalText" id="finalMsg">
+          I made this because you matter to me — a lot.<br/>
+          And I like building little worlds where you feel special.
+        </p>
+
+        <h3 class="finalQuestion">Will you be my favorite pain in the ass? 😏</h3>
+        <div class="finalHint">Choose carefully.</div>
+
+        <div class="finalActions">
+          <button class="btn primary big" id="yesBtn">Yes ✅</button>
+          <button class="btn big" id="noBtn">No 🙃</button>
+
+          <button class="miniClose" id="closeFinal">Close</button>
+        </div>
+
+        <div class="finalToast" id="noMsg"></div>
+      </div>
+
+      <!-- Celebration -->
+      <div class="celebrateWrap" id="celebrateCard">
+        <div class="bigLine">
+          <b>I knew you’d say yes 😄</b><br/><br/>
+          Perfect choice. Now come here. 🤍<br/><br/>
+          Happy Valentine’s Day ✨<br/><br/>
+          — <b>Sadath Ji</b>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
